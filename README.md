@@ -1,0 +1,1 @@
+# amad-logo-shop
